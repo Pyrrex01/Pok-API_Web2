@@ -1,0 +1,26 @@
+{
+  "name": "pokemon_api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run build && node server.js",
+    "dev": "concurrently -k -n API,WEB -c cyan,magenta \"node --watch server.js\" \"vite --config vite.config.js\"",
+    "build": "vite build --config vite.config.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^10.0.5",
+    "vite": "^5.4.21"
+  }
+}
